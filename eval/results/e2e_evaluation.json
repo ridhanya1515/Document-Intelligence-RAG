@@ -1,0 +1,23 @@
+{
+  "status": "completed",
+  "model": "gemini-3.5-flash-lite",
+  "mode": "hybrid_rerank",
+  "chunk_size": 500,
+  "top_k": 5,
+  "total_attempted": 70,
+  "total_completed": 70,
+  "total_errors": 0,
+  "citation_accuracy_answerable": 0.9206,
+  "avg_faithfulness_answerable": 0.8895,
+  "unanswerable_refusal_accuracy": 1.0,
+  "overall_refusal_rate": 0.1571,
+  "false_refusal_rate_answerable": 0.0635,
+  "avg_retrieval_latency_ms": 1220.33,
+  "avg_generation_latency_ms": 2498.89,
+  "avg_total_latency_ms": 3742.65,
+  "total_prompt_tokens": 205987,
+  "total_output_tokens": 6568,
+  "total_tokens": 212555,
+  "avg_tokens_per_query": 3036.5,
+  "estimated_api_cost_usd": "Unavailable (depends on Gemini API free vs paid billing tier)"
+}

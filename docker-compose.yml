@@ -1,0 +1,54 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: docintel-backend
+    command: ["uvicorn", "docintel.api.app:app", "--host", "0.0.0.0", "--port", "8000"]
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    environment:
+      - RAW_DIR=/app/data/raw
+      - PROCESSED_DIR=/app/data/processed
+      - CHROMA_DIR=/app/data/chroma
+      - SQLITE_DB_PATH=/app/data/docintel.db
+      - EVAL_DIR=/app/eval/results
+    volumes:
+      - ./data:/app/data
+      - hf_cache:/app/.cache/huggingface
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 40s
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: docintel-frontend
+    command:
+      [
+        "streamlit",
+        "run",
+        "src/docintel/ui/streamlit_app.py",
+        "--server.port=8501",
+        "--server.address=0.0.0.0",
+        "--server.headless=true"
+      ]
+    ports:
+      - "8501:8501"
+    environment:
+      - API_BASE_URL=http://backend:8000
+      - DOCINTEL_API_TOKEN=${DOCINTEL_API_TOKEN:-}
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  hf_cache:

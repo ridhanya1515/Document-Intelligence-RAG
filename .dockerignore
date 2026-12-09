@@ -1,0 +1,14 @@
+.venv/
+.git/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+.env
+data/chroma/
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+tmp/
+*.log
+eval/results/*.png

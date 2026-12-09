@@ -1,0 +1,2163 @@
+[
+  {
+    "id": "q01",
+    "category": "date",
+    "answerable": true,
+    "question": "What is the Master Direction reference number and original issue date of the RBI KYC Direction?",
+    "expected_answer": "Master Direction DBR.AML.BC.No.81/14.01.001/2015-16 (RBI/DBR/2015-16/18), issued on February 25, 2016.",
+    "actual_answer": "The Master Direction reference number is RBI/DBR/2015-16/18 (Master Direction DBR.AML.BC.No.81/14.01.001/2015-16) and the original issue date is February 25, 2016.",
+    "expected_pages": [
+      1
+    ],
+    "retrieved_pages": [
+      1,
+      97,
+      107,
+      63,
+      4
+    ],
+    "cited_pages": [
+      1
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 0.7222,
+    "retrieval_latency_ms": 1423.72,
+    "generation_latency_ms": 2401.94,
+    "total_latency_ms": 5352.4,
+    "prompt_tokens": 3025,
+    "output_tokens": 104,
+    "total_tokens": 3129,
+    "error": null
+  },
+  {
+    "id": "q02",
+    "category": "date",
+    "answerable": true,
+    "question": "What is the latest update date shown on the cover page of the Master Direction?",
+    "expected_answer": "August 14, 2025.",
+    "actual_answer": "August 14, 2025",
+    "expected_pages": [
+      1
+    ],
+    "retrieved_pages": [
+      1,
+      107,
+      54,
+      63,
+      67
+    ],
+    "cited_pages": [
+      1
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 1.0,
+    "retrieval_latency_ms": 1006.25,
+    "generation_latency_ms": 3883.69,
+    "total_latency_ms": 4890.99,
+    "prompt_tokens": 2618,
+    "output_tokens": 44,
+    "total_tokens": 2662,
+    "error": null
+  },
+  {
+    "id": "q03",
+    "category": "factual",
+    "answerable": true,
+    "question": "In what year was the Financial Action Task Force (FATF) established and what is India's status in it?",
+    "expected_answer": "FATF was established in 1989 and India is a member of FATF.",
+    "actual_answer": "The Financial Action Task Force (FATF) was established in 1989. India is a member of the FATF and is committed to upholding measures to protect the integrity of the international financial system.",
+    "expected_pages": [
+      3
+    ],
+    "retrieved_pages": [
+      3,
+      56,
+      84,
+      21,
+      60
+    ],
+    "cited_pages": [
+      3
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 1.0,
+    "retrieval_latency_ms": 992.31,
+    "generation_latency_ms": 1380.61,
+    "total_latency_ms": 2374.61,
+    "prompt_tokens": 3087,
+    "output_tokens": 75,
+    "total_tokens": 3162,
+    "error": null
+  },
+  {
+    "id": "q04",
+    "category": "factual",
+    "answerable": true,
+    "question": "Which two Indian legal instruments form the core legal framework on AML and CFT according to the Introduction?",
+    "expected_answer": "The Prevention of Money-Laundering Act, 2002 and the Prevention of Money-Laundering (Maintenance of Records) Rules, 2005.",
+    "actual_answer": "The Prevention of Money-Laundering Act, 2002 and the Prevention of Money-Laundering (Maintenance of Records) Rules, 2005 form the legal framework on Anti-Money Laundering (AML) and Countering Financing of Terrorism (CFT).",
+    "expected_pages": [
+      3
+    ],
+    "retrieved_pages": [
+      69,
+      60,
+      21,
+      62,
+      3
+    ],
+    "cited_pages": [
+      3
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 0.9565,
+    "retrieval_latency_ms": 997.26,
+    "generation_latency_ms": 6199.46,
+    "total_latency_ms": 7198.01,
+    "prompt_tokens": 3228,
+    "output_tokens": 92,
+    "total_tokens": 3320,
+    "error": null
+  },
+  {
+    "id": "q05",
+    "category": "factual",
+    "answerable": true,
+    "question": "What rule applies when there is a variance in KYC/AML standards between RBI and host country regulators for overseas branches of Regulated Entities?",
+    "expected_answer": "Branches or subsidiaries of Regulated Entities must adopt the more stringent regulation of the two.",
+    "actual_answer": "In case there is a variance in KYC/AML standards prescribed by the Reserve Bank of India and the host country regulators, branches/subsidiaries of Regulated Entities are required to adopt the more stringent regulation of the two.",
+    "expected_pages": [
+      4
+    ],
+    "retrieved_pages": [
+      4,
+      16,
+      12,
+      18,
+      28
+    ],
+    "cited_pages": [
+      4
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 0.9545,
+    "retrieval_latency_ms": 1041.97,
+    "generation_latency_ms": 1067.07,
+    "total_latency_ms": 2109.99,
+    "prompt_tokens": 2917,
+    "output_tokens": 78,
+    "total_tokens": 2995,
+    "error": null
+  },
+  {
+    "id": "q06",
+    "category": "numeric",
+    "answerable": true,
+    "question": "What ownership percentage defines controlling ownership interest for a Beneficial Owner in a company?",
+    "expected_answer": "More than 10 percent of the shares or capital or profits of the company.",
+    "actual_answer": "\"Controlling ownership interest\" means ownership of/entitlement to more than 10 percent of the shares or capital or profits of the company.",
+    "expected_pages": [
+      5
+    ],
+    "retrieved_pages": [
+      6,
+      5,
+      38,
+      1,
+      11
+    ],
+    "cited_pages": [
+      5
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 1.0,
+    "retrieval_latency_ms": 937.71,
+    "generation_latency_ms": 758.13,
+    "total_latency_ms": 1697.07,
+    "prompt_tokens": 2842,
+    "output_tokens": 62,
+    "total_tokens": 2904,
+    "error": null
+  },
+  {
+    "id": "q07",
+    "category": "similar_terminology",
+    "answerable": true,
+    "question": "How does the Beneficial Owner ownership threshold differ between a partnership firm and an unincorporated association or body of individuals?",
+    "expected_answer": "For a partnership firm, the threshold is more than 10 percent of capital or profits, whereas for an unincorporated association or body of individuals it is more than 15 percent of the property, capital, or profits.",
+    "actual_answer": "For an unincorporated association or body of individuals, the beneficial owner is a natural person who has ownership of or entitlement to more than 15 percent of the property, capital, or profits. The provided passages do not specify a numerical ownership threshold for a beneficial owner in the case of a partnership firm.",
+    "expected_pages": [
+      5,
+      6
+    ],
+    "retrieved_pages": [
+      6,
+      37,
+      88,
+      89,
+      36
+    ],
+    "cited_pages": [
+      6
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 0.76,
+    "retrieval_latency_ms": 880.14,
+    "generation_latency_ms": 1099.83,
+    "total_latency_ms": 1980.87,
+    "prompt_tokens": 2645,
+    "output_tokens": 93,
+    "total_tokens": 2738,
+    "error": null
+  },
+  {
+    "id": "q08",
+    "category": "factual",
+    "answerable": true,
+    "question": "Who is identified as the beneficial owner when the customer is a trust?",
+    "expected_answer": "The author of the trust, the trustee, beneficiaries with 10 percent or more interest in the trust, and any other natural person exercising ultimate effective control.",
+    "actual_answer": "When the customer is a trust, the identification of the beneficial owner(s) shall include the author of the trust, the trustee, the beneficiaries with 10 percent or more interest in the trust, and any other natural person exercising ultimate effective control over the trust through a chain of control or ownership.",
+    "expected_pages": [
+      6
+    ],
+    "retrieved_pages": [
+      6,
+      38,
+      46,
+      47,
+      11
+    ],
+    "cited_pages": [
+      6
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 1.0,
+    "retrieval_latency_ms": 926.51,
+    "generation_latency_ms": 840.89,
+    "total_latency_ms": 1768.44,
+    "prompt_tokens": 3261,
+    "output_tokens": 94,
+    "total_tokens": 3355,
+    "error": null
+  },
+  {
+    "id": "q09",
+    "category": "factual",
+    "answerable": true,
+    "question": "Who can certify copies of KYC documents for NRIs and PIOs residing abroad?",
+    "expected_answer": "Authorised officials of overseas branches of Scheduled Commercial Banks registered in India, overseas banks with Indian bank relationships, Notary Public abroad, Court Magistrate, Judge, or Indian Embassy/Consulate General.",
+    "actual_answer": "For Non-Resident Indians (NRIs) and Persons of Indian Origin (PIOs), original certified copies may be certified by any of the following:\n\u2022 Authorised officials of overseas branches of Scheduled Commercial Banks registered in India\n\u2022 Branches of overseas banks with whom Indian banks have relationships\n\u2022 Notary Public abroad\n\u2022 Court Magistrate\n\u2022 Judge\n\u2022 Indian Embassy/Consulate General in the country where the non-resident customer resides",
+    "expected_pages": [
+      6
+    ],
+    "retrieved_pages": [
+      6,
+      48,
+      45,
+      94,
+      40
+    ],
+    "cited_pages": [
+      6
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 0.9773,
+    "retrieval_latency_ms": 930.07,
+    "generation_latency_ms": 2104.1,
+    "total_latency_ms": 3036.66,
+    "prompt_tokens": 2840,
+    "output_tokens": 127,
+    "total_tokens": 2967,
+    "error": null
+  },
+  {
+    "id": "q10",
+    "category": "factual",
+    "answerable": true,
+    "question": "What location metadata must be captured alongside the live photo during Digital KYC?",
+    "expected_answer": "The latitude and longitude of the location where the live photo is taken.",
+    "actual_answer": "During Digital KYC, the latitude and longitude of the location where the live photo is being taken must be captured.",
+    "expected_pages": [
+      7
+    ],
+    "retrieved_pages": [
+      71,
+      7,
+      58,
+      30,
+      25
+    ],
+    "cited_pages": [
+      7
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 0.8182,
+    "retrieval_latency_ms": 984.77,
+    "generation_latency_ms": 3246.5,
+    "total_latency_ms": 4232.69,
+    "prompt_tokens": 3262,
+    "output_tokens": 55,
+    "total_tokens": 3317,
+    "error": null
+  },
+  {
+    "id": "q11",
+    "category": "factual",
+    "answerable": true,
+    "question": "List the six Officially Valid Documents (OVDs) defined in the Master Direction.",
+    "expected_answer": "Passport, driving licence, proof of possession of Aadhaar number, Voter's Identity Card issued by the Election Commission of India, NREGA job card signed by a State Government officer, and a letter issued by the National Population Register containing name and address.",
+    "actual_answer": "The six Officially Valid Documents (OVDs) defined are: the passport, the driving licence, proof of possession of Aadhaar number, the Voter's Identity Card issued by the Election Commission of India, job card issued by NREGA duly signed by an officer of the State Government, and letter issued by the National Population Register containing details of name and address.",
+    "expected_pages": [
+      8
+    ],
+    "retrieved_pages": [
+      107,
+      9,
+      54,
+      2,
+      8
+    ],
+    "cited_pages": [
+      8
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 0.9474,
+    "retrieval_latency_ms": 960.74,
+    "generation_latency_ms": 1469.71,
+    "total_latency_ms": 2431.12,
+    "prompt_tokens": 2485,
+    "output_tokens": 107,
+    "total_tokens": 2592,
+    "error": null
+  },
+  {
+    "id": "q12",
+    "category": "multi_page",
+    "answerable": true,
+    "question": "What documents qualify as deemed OVDs for proof of address when a customer's OVD does not have an updated address, and what is the utility bill age limit?",
+    "expected_answer": "Deemed OVDs include utility bills not more than two months old, property or municipal tax receipts, pension or family pension PPOs containing address, and employer accommodation allotment letters or leave and licence agreements from eligible employers.",
+    "actual_answer": "When the OVD furnished by the customer does not have an updated address, the following documents or their equivalent e-documents are deemed to be OVDs for the limited purpose of proof of address: (i) utility bill which is not more than two months old of any service provider (electricity, telephone, post-paid mobile phone, piped gas, water bill); (ii) property or Municipal tax receipt; (iii) pension or family pension payment orders (PPOs) issued to retired employees by Government Departments or Public Sector Undertakings, if they contain the address; (iv) letter of allotment of accommodation from employer issued by State Government or Central Government Departments, statutory or regulatory bodies, public sector undertakings, scheduled commercial banks, financial institutions and listed companies, and leave and licence agreements with such employers allotting official accommodation. The age limit for the utility bill is that it must not be more than two months old.",
+    "expected_pages": [
+      8,
+      9
+    ],
+    "retrieved_pages": [
+      32,
+      9,
+      8,
+      31,
+      40
+    ],
+    "cited_pages": [
+      9,
+      8
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 0.978,
+    "retrieval_latency_ms": 962.25,
+    "generation_latency_ms": 1306.33,
+    "total_latency_ms": 2270.34,
+    "prompt_tokens": 3375,
+    "output_tokens": 222,
+    "total_tokens": 3597,
+    "error": null
+  },
+  {
+    "id": "q13",
+    "category": "numeric",
+    "answerable": true,
+    "question": "Within how many months must a customer submit an OVD with their current address after submitting a deemed OVD?",
+    "expected_answer": "Within a period of three months.",
+    "actual_answer": "A customer must submit an Officially Valid Document (OVD) with their current address within a period of three months of submitting the deemed OVD.",
+    "expected_pages": [
+      9
+    ],
+    "retrieved_pages": [
+      9,
+      40,
+      31,
+      32,
+      8
+    ],
+    "cited_pages": [
+      9
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 0.8571,
+    "retrieval_latency_ms": 956.16,
+    "generation_latency_ms": 1157.6,
+    "total_latency_ms": 2115.09,
+    "prompt_tokens": 3362,
+    "output_tokens": 62,
+    "total_tokens": 3424,
+    "error": null
+  },
+  {
+    "id": "q14",
+    "category": "numeric",
+    "answerable": true,
+    "question": "What transaction amount triggers Customer Due Diligence (CDD) for an occasional transaction?",
+    "expected_answer": "An amount equal to or exceeding rupees fifty thousand (whether single or connected transactions), or any international money transfer operation.",
+    "actual_answer": "An occasional transaction of an amount equal to or exceeding rupees fifty thousand, whether conducted as a single transaction or several transactions that appear to be connected, triggers customer due diligence.",
+    "expected_pages": [
+      11
+    ],
+    "retrieved_pages": [
+      22,
+      24,
+      39,
+      45,
+      1
+    ],
+    "cited_pages": [
+      22
+    ],
+    "refused": false,
+    "citation_correct": false,
+    "faithfulness_score": 0.95,
+    "retrieval_latency_ms": 985.59,
+    "generation_latency_ms": 1399.87,
+    "total_latency_ms": 2386.48,
+    "prompt_tokens": 2824,
+    "output_tokens": 67,
+    "total_tokens": 2891,
+    "error": null
+  },
+  {
+    "id": "q15",
+    "category": "similar_terminology",
+    "answerable": true,
+    "question": "What is the difference between a Customer and a Walk-in Customer in the Master Direction?",
+    "expected_answer": "A Customer is a person engaged in a financial transaction or activity with an RE (including one on whose behalf they act), whereas a Walk-in Customer does not have an account-based relationship with the RE but undertakes transactions with it.",
+    "actual_answer": "A \"Customer\" is defined as a person who is engaged in a financial transaction or activity with a Regulated Entity (RE), including a person on whose behalf the person engaged in the transaction or activity is acting. A \"Walk-in Customer\" is a person who does not have an account-based relationship with the RE, but undertakes transactions with the RE.",
+    "expected_pages": [
+      11
+    ],
+    "retrieved_pages": [
+      107,
+      69,
+      63,
+      11,
+      68
+    ],
+    "cited_pages": [
+      11
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 0.963,
+    "retrieval_latency_ms": 971.08,
+    "generation_latency_ms": 1316.1,
+    "total_latency_ms": 2288.61,
+    "prompt_tokens": 2869,
+    "output_tokens": 106,
+    "total_tokens": 2975,
+    "error": null
+  },
+  {
+    "id": "q16",
+    "category": "factual",
+    "answerable": true,
+    "question": "How is a Shell Bank defined and what does physical presence mean?",
+    "expected_answer": "A Shell Bank is a bank with no physical presence (meaningful mind and management) in the country where it is incorporated and licensed, and which is unaffiliated with a regulated financial group subject to effective consolidated supervision.",
+    "actual_answer": "A \u201cShell Bank\u201d is defined as a bank that has no physical presence in the country in which it is incorporated and licensed, and which is unaffiliated with a regulated financial group that is subject to effective consolidated supervision. \"Physical presence\" means meaningful mind and management located within a country, while the mere existence of a local agent or low-level staff does not constitute physical presence.",
+    "expected_pages": [
+      13
+    ],
+    "retrieved_pages": [
+      13,
+      11,
+      10,
+      12,
+      6
+    ],
+    "cited_pages": [
+      13
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 0.8919,
+    "retrieval_latency_ms": 985.59,
+    "generation_latency_ms": 7226.39,
+    "total_latency_ms": 8213.33,
+    "prompt_tokens": 3347,
+    "output_tokens": 110,
+    "total_tokens": 3457,
+    "error": null
+  },
+  {
+    "id": "q17",
+    "category": "similar_terminology",
+    "answerable": true,
+    "question": "How does a Serial Payment differ from a Cover Payment in wire transfers?",
+    "expected_answer": "A Cover Payment separates the payment message sent directly from ordering to beneficiary institution from the funding cover routed via intermediaries, while a Serial Payment is a direct sequential chain where the wire transfer and accompanying payment message travel together.",
+    "actual_answer": "A Serial Payment refers to a direct sequential chain of payment where the wire transfer and accompanying payment message travel together from the ordering financial institution to the beneficiary financial institution directly or through one or more intermediary financial institutions (such as correspondent banks). In contrast, a Cover Payment refers to a wire transfer that combines a payment message sent directly by the ordering financial institution to the beneficiary financial institution with the routing of the funding instruction (the cover) from the ordering financial institution to the beneficiary financial institution through one or more intermediary financial institutions.",
+    "expected_pages": [
+      13,
+      14
+    ],
+    "retrieved_pages": [
+      14,
+      13,
+      15,
+      64,
+      67
+    ],
+    "cited_pages": [
+      14,
+      13
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 0.9833,
+    "retrieval_latency_ms": 998.24,
+    "generation_latency_ms": 1236.36,
+    "total_latency_ms": 2237.37,
+    "prompt_tokens": 3037,
+    "output_tokens": 140,
+    "total_tokens": 3177,
+    "error": null
+  },
+  {
+    "id": "q18",
+    "category": "factual",
+    "answerable": true,
+    "question": "What are the four key elements that every Regulated Entity's KYC policy must include?",
+    "expected_answer": "Customer Acceptance Policy, Risk Management, Customer Identification Procedures (CIP), and Monitoring of Transactions.",
+    "actual_answer": "The KYC policy shall include the following four key elements: (a) Customer Acceptance Policy; (b) Risk Management; (c) Customer Identification Procedures (CIP); and (d) Monitoring of Transactions.",
+    "expected_pages": [
+      16
+    ],
+    "retrieved_pages": [
+      16,
+      4,
+      19,
+      18,
+      12
+    ],
+    "cited_pages": [
+      16
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 1.0,
+    "retrieval_latency_ms": 994.34,
+    "generation_latency_ms": 3052.83,
+    "total_latency_ms": 4048.08,
+    "prompt_tokens": 2847,
+    "output_tokens": 74,
+    "total_tokens": 2921,
+    "error": null
+  },
+  {
+    "id": "q19",
+    "category": "numeric",
+    "answerable": true,
+    "question": "How frequently must an RE review its Money Laundering and Terrorist Financing Risk Assessment?",
+    "expected_answer": "At least annually.",
+    "actual_answer": "The Money Laundering and Terrorist Financing Risk Assessment exercise shall be reviewed at least annually, while the specific periodicity of the risk assessment exercise is determined by the Board or its delegated committee in alignment with the outcome of the assessment.",
+    "expected_pages": [
+      16
+    ],
+    "retrieved_pages": [
+      16,
+      3,
+      20,
+      39,
+      10
+    ],
+    "cited_pages": [
+      16
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 1.0,
+    "retrieval_latency_ms": 943.19,
+    "generation_latency_ms": 1206.28,
+    "total_latency_ms": 2150.8,
+    "prompt_tokens": 3174,
+    "output_tokens": 78,
+    "total_tokens": 3252,
+    "error": null
+  },
+  {
+    "id": "q20",
+    "category": "similar_terminology",
+    "answerable": true,
+    "question": "Can the Principal Officer of a Regulated Entity also be nominated as its Designated Director?",
+    "expected_answer": "No. In no case shall the Principal Officer be nominated as the Designated Director.",
+    "actual_answer": "No, in no case shall the Principal Officer be nominated as the 'Designated Director'.",
+    "expected_pages": [
+      17
+    ],
+    "retrieved_pages": [
+      17,
+      89,
+      79,
+      77,
+      78
+    ],
+    "cited_pages": [
+      17
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 1.0,
+    "retrieval_latency_ms": 949.09,
+    "generation_latency_ms": 933.51,
+    "total_latency_ms": 1883.43,
+    "prompt_tokens": 2532,
+    "output_tokens": 52,
+    "total_tokens": 2584,
+    "error": null
+  },
+  {
+    "id": "q21",
+    "category": "multi_page",
+    "answerable": true,
+    "question": "How often must audit notes and KYC compliance reports be submitted to the Audit Committee, and can KYC compliance decisions be outsourced?",
+    "expected_answer": "Quarterly audit notes and compliance must be submitted to the Audit Committee, and decision-making functions for determining KYC compliance cannot be outsourced.",
+    "actual_answer": "Audit notes and compliance must be submitted to the Audit Committee on a quarterly basis. Furthermore, REs shall ensure that decision-making functions of determining compliance with KYC norms are not outsourced.",
+    "expected_pages": [
+      18
+    ],
+    "retrieved_pages": [
+      18,
+      43,
+      44,
+      59,
+      34
+    ],
+    "cited_pages": [
+      18
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 0.8421,
+    "retrieval_latency_ms": 1047.12,
+    "generation_latency_ms": 1143.27,
+    "total_latency_ms": 2191.8,
+    "prompt_tokens": 2734,
+    "output_tokens": 70,
+    "total_tokens": 2804,
+    "error": null
+  },
+  {
+    "id": "q22",
+    "category": "factual",
+    "answerable": true,
+    "question": "When an existing KYC-compliant customer wants to open another account with the same RE, is a fresh CDD exercise required?",
+    "expected_answer": "No. REs apply CDD at the UCIC level, so no fresh CDD is needed for identifying an existing KYC-compliant customer opening another account or availing another service from the same RE.",
+    "actual_answer": "No, if an existing KYC-compliant customer of a regulated entity (RE) desires to open another account or avail any other product or service from the same RE, there shall be no need for a fresh CDD exercise as far as identification of the customer is concerned.",
+    "expected_pages": [
+      19
+    ],
+    "retrieved_pages": [
+      34,
+      19,
+      41,
+      44,
+      59
+    ],
+    "cited_pages": [
+      19
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 0.9565,
+    "retrieval_latency_ms": 1025.24,
+    "generation_latency_ms": 994.84,
+    "total_latency_ms": 2021.07,
+    "prompt_tokens": 3074,
+    "output_tokens": 87,
+    "total_tokens": 3161,
+    "error": null
+  },
+  {
+    "id": "q23",
+    "category": "factual",
+    "answerable": true,
+    "question": "What should an RE do under Paragraph 11A if it suspects money laundering and believes performing CDD will tip off the customer?",
+    "expected_answer": "The RE shall not pursue the CDD process and instead file a Suspicious Transaction Report (STR) with FIU-IND.",
+    "actual_answer": "Where an RE forms a suspicion of money laundering or terrorist financing, and it reasonably believes that performing the CDD process will tip-off the customer, it shall not pursue the CDD process, and instead file an STR with FIU-IND.",
+    "expected_pages": [
+      20
+    ],
+    "retrieved_pages": [
+      20,
+      24,
+      19,
+      16,
+      47
+    ],
+    "cited_pages": [
+      20
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 1.0,
+    "retrieval_latency_ms": 952.21,
+    "generation_latency_ms": 1101.85,
+    "total_latency_ms": 2055.04,
+    "prompt_tokens": 3071,
+    "output_tokens": 83,
+    "total_tokens": 3154,
+    "error": null
+  },
+  {
+    "id": "q24",
+    "category": "factual",
+    "answerable": true,
+    "question": "What are the three risk categories for customers and should a customer's risk category be disclosed to them?",
+    "expected_answer": "Customers are categorized as low, medium, and high-risk, and the risk categorization and its specific reasons must be kept confidential and not revealed to the customer.",
+    "actual_answer": "Customers shall be categorised into low, medium, and high-risk categories. The risk categorisation of a customer and the specific reasons for such categorisation must be kept confidential and shall not be revealed to the customer to avoid tipping them off.",
+    "expected_pages": [
+      21
+    ],
+    "retrieved_pages": [
+      21,
+      39,
+      46,
+      32,
+      16
+    ],
+    "cited_pages": [
+      21
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 0.9524,
+    "retrieval_latency_ms": 979.97,
+    "generation_latency_ms": 4798.18,
+    "total_latency_ms": 5779.13,
+    "prompt_tokens": 3302,
+    "output_tokens": 82,
+    "total_tokens": 3384,
+    "error": null
+  },
+  {
+    "id": "q25",
+    "category": "factual",
+    "answerable": true,
+    "question": "Is bank introduction required from existing account holders when opening a new bank account?",
+    "expected_answer": "No. REs must ensure that introduction is not sought while opening accounts.",
+    "actual_answer": "I could not find this in the documents",
+    "expected_pages": [
+      22
+    ],
+    "retrieved_pages": [
+      33,
+      61,
+      48,
+      32,
+      41
+    ],
+    "cited_pages": [],
+    "refused": true,
+    "citation_correct": false,
+    "faithfulness_score": 0.0,
+    "retrieval_latency_ms": 960.23,
+    "generation_latency_ms": 965.28,
+    "total_latency_ms": 1926.38,
+    "prompt_tokens": 2832,
+    "output_tokens": 36,
+    "total_tokens": 2868,
+    "error": null
+  },
+  {
+    "id": "q26",
+    "category": "multi_page",
+    "answerable": true,
+    "question": "What conditions apply when an RE relies on Customer Due Diligence done by a third party?",
+    "expected_answer": "The RE must obtain CDD records immediately from the third party or CKYCR, ensure documentation is available upon request without delay, confirm the third party is regulated and compliant with PML Act record-keeping, ensure the third party is not in a high-risk jurisdiction, and retain ultimate responsibility for CDD.",
+    "actual_answer": "When relying on customer due diligence done by a third party, REs are subject to the following conditions:\n(a) Records or the information of the customer due diligence carried out by the third party is obtained immediately from the third party or from the Central KYC Records Registry.\n(b) Adequate steps are taken by REs to satisfy themselves that copies of identification data and other relevant documentation relating to the customer due diligence requirements shall be made available from the third party upon request without delay.\n(c) The third party is regulated, supervised or monitored for, and has measures in place for, compliance with customer due diligence and record-keeping requirements in line with the requirements and obligations under the PML Act.\n(d) The third party shall not be based in a country or jurisdiction assessed as high risk.\n(e) The ultimate responsibility for customer due diligence and undertaking enhanced due diligence measures, as applicable, will be with the RE.",
+    "expected_pages": [
+      22,
+      23
+    ],
+    "retrieved_pages": [
+      23,
+      22,
+      39,
+      24,
+      45
+    ],
+    "cited_pages": [
+      23,
+      22
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 0.9889,
+    "retrieval_latency_ms": 861.48,
+    "generation_latency_ms": 1790.07,
+    "total_latency_ms": 2652.53,
+    "prompt_tokens": 2855,
+    "output_tokens": 227,
+    "total_tokens": 3082,
+    "error": null
+  },
+  {
+    "id": "q27",
+    "category": "factual",
+    "answerable": true,
+    "question": "What must an RE ensure regarding redaction when a customer submits an Aadhaar copy where Aadhaar authentication is not required?",
+    "expected_answer": "The RE must ensure that the customer redacts or blacks out their Aadhaar number through appropriate means.",
+    "actual_answer": "An RE shall ensure that where its customer submits a proof of possession of Aadhaar Number containing Aadhaar Number, such customer redacts or blacks out his Aadhaar number through appropriate means where the authentication of Aadhaar number is not required.",
+    "expected_pages": [
+      26
+    ],
+    "retrieved_pages": [
+      26,
+      42,
+      30,
+      25,
+      31
+    ],
+    "cited_pages": [
+      26
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 1.0,
+    "retrieval_latency_ms": 915.94,
+    "generation_latency_ms": 6777.71,
+    "total_latency_ms": 7695.0,
+    "prompt_tokens": 3321,
+    "output_tokens": 80,
+    "total_tokens": 3401,
+    "error": null
+  },
+  {
+    "id": "q28",
+    "category": "multi_page",
+    "answerable": true,
+    "question": "What are the balance, annual credit, term loan, and duration limits for accounts opened using Aadhaar OTP-based e-KYC in non-face-to-face mode?",
+    "expected_answer": "Aggregate deposit balance cannot exceed Rs. 1 lakh, aggregate credits in a financial year cannot exceed Rs. 2 lakh, term loans cannot exceed Rs. 60,000 in a year, and the account cannot continue beyond one year without full CDD or V-CIP.",
+    "actual_answer": "For accounts opened using Aadhaar OTP-based e-KYC in non-face-to-face mode: (1) The aggregate balance of all deposit accounts of the customer shall not exceed rupees one lakh; (2) The aggregate of all credits in a financial year across all deposit accounts taken together shall not exceed rupees two lakh; (3) For borrowal accounts, only term loans shall be sanctioned, and the aggregate amount of term loans sanctioned in a year shall not exceed rupees sixty thousand; (4) The accounts shall not be allowed for more than one year unless identification as per paragraph 16 or paragraph 18 (V-CIP) is carried out.",
+    "expected_pages": [
+      26,
+      27
+    ],
+    "retrieved_pages": [
+      27,
+      33,
+      26,
+      28,
+      42
+    ],
+    "cited_pages": [
+      27,
+      26
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 0.9833,
+    "retrieval_latency_ms": 972.97,
+    "generation_latency_ms": 1515.13,
+    "total_latency_ms": 2489.13,
+    "prompt_tokens": 3273,
+    "output_tokens": 174,
+    "total_tokens": 3447,
+    "error": null
+  },
+  {
+    "id": "q29",
+    "category": "factual",
+    "answerable": true,
+    "question": "What happens if full CDD is not completed within one year for deposit and borrowal accounts opened via Aadhaar OTP-based e-KYC?",
+    "expected_answer": "Deposit accounts must be closed immediately, and for borrowal accounts no further debits are allowed.",
+    "actual_answer": "If the CDD procedure is not completed within a year in respect of deposit accounts opened using OTP based e-KYC, the accounts shall be closed immediately. In respect of borrowal accounts, no further debits shall be allowed.",
+    "expected_pages": [
+      27
+    ],
+    "retrieved_pages": [
+      27,
+      26,
+      34,
+      42,
+      28
+    ],
+    "cited_pages": [
+      27
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 1.0,
+    "retrieval_latency_ms": 964.29,
+    "generation_latency_ms": 1876.28,
+    "total_latency_ms": 2841.65,
+    "prompt_tokens": 3196,
+    "output_tokens": 80,
+    "total_tokens": 3276,
+    "error": null
+  },
+  {
+    "id": "q30",
+    "category": "multi_chunk",
+    "answerable": true,
+    "question": "What security testing and IP/location controls are required for V-CIP infrastructure?",
+    "expected_answer": "V-CIP infrastructure must prevent connections from IPs outside India or spoofed IPs, capture live GPS coordinates and date-time stamps, undergo VA/PT and security audits by CERT-In empanelled auditors, and store all recordings on systems located in India.",
+    "actual_answer": "For V-CIP infrastructure, the required security testing and IP/location controls are:\n1. Necessary tests such as Vulnerability Assessment, Penetration testing, and a Security Audit must be conducted to ensure robustness and end-to-end encryption capabilities, with any critical gap mitigated before roll-out. These tests must be performed by empanelled auditors of the Indian Computer Emergency Response Team (CERT-In) and periodically in conformance with internal/regulatory guidelines.\n2. The V-CIP application software and relevant APIs/webservices must undergo appropriate testing of functional, performance, and maintenance strength before being used in a live environment, with critical gaps closed prior to roll-out.\n3. The infrastructure/application should be capable of preventing connections from IP addresses outside India or from spoofed IP addresses.\n4. Video recordings must contain the live GPS co-ordinates (geo-tagging) of the customer undertaking the V-CIP along with a date-time stamp.",
+    "expected_pages": [
+      28,
+      29,
+      31
+    ],
+    "retrieved_pages": [
+      29,
+      28,
+      31,
+      30,
+      45
+    ],
+    "cited_pages": [
+      29,
+      28
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 0.8723,
+    "retrieval_latency_ms": 891.73,
+    "generation_latency_ms": 1101.56,
+    "total_latency_ms": 1995.0,
+    "prompt_tokens": 3196,
+    "output_tokens": 234,
+    "total_tokens": 3430,
+    "error": null
+  },
+  {
+    "id": "q31",
+    "category": "numeric",
+    "answerable": true,
+    "question": "How old can an Aadhaar XML file or Secure QR Code be for V-CIP, and within how many working days must the V-CIP video process occur after downloading KYC info?",
+    "expected_answer": "Not older than three working days, and the V-CIP video process must also be undertaken within three working days of downloading or obtaining the KYC information.",
+    "actual_answer": "In case of offline verification of Aadhaar using an XML file or Aadhaar Secure QR Code, the file or QR code generation date must not be older than three working days from the date of carrying out V-CIP. Additionally, the video process of the V-CIP must be undertaken within three working days of downloading or obtaining the identification information through CKYCR, Aadhaar authentication, or equivalent e-document.",
+    "expected_pages": [
+      30
+    ],
+    "retrieved_pages": [
+      30,
+      72,
+      28,
+      31,
+      29
+    ],
+    "cited_pages": [
+      30
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 0.975,
+    "retrieval_latency_ms": 889.24,
+    "generation_latency_ms": 2806.13,
+    "total_latency_ms": 3696.33,
+    "prompt_tokens": 3261,
+    "output_tokens": 116,
+    "total_tokens": 3377,
+    "error": null
+  },
+  {
+    "id": "q32",
+    "category": "factual",
+    "answerable": true,
+    "question": "Is a printed copy of e-PAN valid for customer verification during V-CIP, and what audit is required before activating V-CIP accounts?",
+    "expected_answer": "No, a printed copy of an equivalent e-document including e-PAN is not valid for V-CIP, and V-CIP accounts become operational only after concurrent audit.",
+    "actual_answer": "No, the use of a printed copy of an equivalent e-document including e-PAN is not valid for the V-CIP. All accounts opened through V-CIP must be made operational only after being subjected to concurrent audit to ensure the integrity of the process and the acceptability of the outcome.",
+    "expected_pages": [
+      31
+    ],
+    "retrieved_pages": [
+      31,
+      28,
+      26,
+      30,
+      68
+    ],
+    "cited_pages": [
+      31
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 0.9615,
+    "retrieval_latency_ms": 913.66,
+    "generation_latency_ms": 872.81,
+    "total_latency_ms": 1788.07,
+    "prompt_tokens": 3253,
+    "output_tokens": 92,
+    "total_tokens": 3345,
+    "error": null
+  },
+  {
+    "id": "q33",
+    "category": "numeric",
+    "answerable": true,
+    "question": "What are the transaction and balance limits for a Small Account under Paragraph 23?",
+    "expected_answer": "Aggregate credits in a financial year cannot exceed Rs. 1 lakh, monthly withdrawals and transfers cannot exceed Rs. 10,000, and the balance at any point cannot exceed Rs. 50,000 (excluding Government grants and welfare benefits).",
+    "actual_answer": "The limitations for a 'Small Account' under Paragraph 23 are: \ni. The aggregate of all credits in a financial year does not exceed rupees one lakh;\nii. The aggregate of all withdrawals and transfers in a month does not exceed rupees ten thousand; and\niii. The balance at any point of time does not exceed rupees fifty thousand.",
+    "expected_pages": [
+      32
+    ],
+    "retrieved_pages": [
+      32,
+      33,
+      10,
+      34,
+      39
+    ],
+    "cited_pages": [
+      32
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 1.0,
+    "retrieval_latency_ms": 940.25,
+    "generation_latency_ms": 2163.31,
+    "total_latency_ms": 3104.41,
+    "prompt_tokens": 2860,
+    "output_tokens": 106,
+    "total_tokens": 2966,
+    "error": null
+  },
+  {
+    "id": "q34",
+    "category": "factual",
+    "answerable": true,
+    "question": "How long does a Small Account remain operational and are foreign remittances permitted in it?",
+    "expected_answer": "Initially 12 months, extendable by another 12 months if the holder provides evidence of having applied for an OVD (reviewed after 24 months); foreign remittances cannot be credited unless full identity is established.",
+    "actual_answer": "The small account shall remain operational initially for a period of twelve months, which can be extended for a further period of twelve months provided the account holder applies and furnishes evidence of having applied for any of the OVDs during the first twelve months. Additionally, it shall remain operational between April 1, 2020 and June 30, 2020 and such other periods as may be notified by the Central Government. Foreign remittances are not allowed to be credited into the account unless the identity of the customer is fully established as per paragraph 16 or paragraph 18.",
+    "expected_pages": [
+      33
+    ],
+    "retrieved_pages": [
+      33,
+      48,
+      32,
+      34,
+      9
+    ],
+    "cited_pages": [
+      33
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 0.98,
+    "retrieval_latency_ms": 1232.19,
+    "generation_latency_ms": 9456.86,
+    "total_latency_ms": 10690.32,
+    "prompt_tokens": 2708,
+    "output_tokens": 154,
+    "total_tokens": 2862,
+    "error": null
+  },
+  {
+    "id": "q35",
+    "category": "numeric",
+    "answerable": true,
+    "question": "At what balance and annual credit thresholds must an NBFC notify a simplified-procedure account holder to submit full KYC documents?",
+    "expected_answer": "When the balance reaches Rs. 40,000 or total credits in a year reach Rs. 80,000.",
+    "actual_answer": "I could not find this in the documents",
+    "expected_pages": [
+      34
+    ],
+    "retrieved_pages": [
+      34,
+      33,
+      48,
+      44,
+      43
+    ],
+    "cited_pages": [],
+    "refused": true,
+    "citation_correct": false,
+    "faithfulness_score": 0.0,
+    "retrieval_latency_ms": 1704.87,
+    "generation_latency_ms": 1147.29,
+    "total_latency_ms": 2853.63,
+    "prompt_tokens": 2867,
+    "output_tokens": 36,
+    "total_tokens": 2903,
+    "error": null
+  },
+  {
+    "id": "q36",
+    "category": "factual",
+    "answerable": true,
+    "question": "When an account with completed full KYC is transferred to another branch of the same RE, is fresh KYC verification required?",
+    "expected_answer": "No, KYC verification done by one branch/office is valid for transfer to any other branch/office of the same RE if full KYC was done and periodic updation is not due.",
+    "actual_answer": "No, KYC verification once done by one branch/office of the RE shall be valid for transfer of the account to any other branch/office of the same RE, provided full KYC verification has already been done for the concerned account and the same is not due for periodic updation.",
+    "expected_pages": [
+      34
+    ],
+    "retrieved_pages": [
+      34,
+      59,
+      41,
+      40,
+      34
+    ],
+    "cited_pages": [
+      34
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 1.0,
+    "retrieval_latency_ms": 1189.88,
+    "generation_latency_ms": 1574.19,
+    "total_latency_ms": 2765.41,
+    "prompt_tokens": 3102,
+    "output_tokens": 89,
+    "total_tokens": 3191,
+    "error": null
+  },
+  {
+    "id": "q37",
+    "category": "multi_page",
+    "answerable": true,
+    "question": "How many business/activity proof documents are normally required when opening an account for a sole proprietary firm, and what exception exists?",
+    "expected_answer": "Normally any two listed business activity proofs (such as Udyam Registration Certificate, Shop & Establishment licence, GST certificate, ITR, or utility bills) plus CDD of the proprietor; at its discretion, an RE may accept one document if it conducts contact point verification.",
+    "actual_answer": "Normally, any two of the specified documents (or equivalent e-documents) as a proof of business/activity in the name of the proprietary firm shall be obtained. As an exception, in cases where the REs are satisfied that it is not possible to furnish two such documents, REs may, at their discretion, accept only one of those documents as proof of business/activity, provided they undertake contact point verification, collect other required information/clarification to establish the existence of the firm, and confirm and satisfy themselves that the business activity has been verified from the address of the proprietary concern.",
+    "expected_pages": [
+      34,
+      35
+    ],
+    "retrieved_pages": [
+      34,
+      35,
+      33,
+      36,
+      1
+    ],
+    "cited_pages": [
+      34,
+      35
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 0.9245,
+    "retrieval_latency_ms": 1679.92,
+    "generation_latency_ms": 1382.15,
+    "total_latency_ms": 3064.07,
+    "prompt_tokens": 2512,
+    "output_tokens": 156,
+    "total_tokens": 2668,
+    "error": null
+  },
+  {
+    "id": "q38",
+    "category": "multi_page",
+    "answerable": true,
+    "question": "What documents must be obtained when opening a bank account for a company?",
+    "expected_answer": "Certified copies or equivalent e-documents of Certificate of Incorporation, Memorandum and Articles of Association, company PAN, Board resolution and power of attorney, paragraph 16 docs for beneficial owners and authorised signatories, names of senior management, and registered/principal business office address.",
+    "actual_answer": "I could not find this in the documents",
+    "expected_pages": [
+      35,
+      36
+    ],
+    "retrieved_pages": [
+      41,
+      33,
+      48,
+      36,
+      32
+    ],
+    "cited_pages": [],
+    "refused": true,
+    "citation_correct": false,
+    "faithfulness_score": 0.0,
+    "retrieval_latency_ms": 1569.26,
+    "generation_latency_ms": 3197.8,
+    "total_latency_ms": 4768.91,
+    "prompt_tokens": 2677,
+    "output_tokens": 36,
+    "total_tokens": 2713,
+    "error": null
+  },
+  {
+    "id": "q39",
+    "category": "factual",
+    "answerable": true,
+    "question": "Which entities are exempt from beneficial owner shareholder identification under Paragraph 34?",
+    "expected_answer": "Entities listed on a stock exchange in India, entities resident in Central Government notified jurisdictions and listed on stock exchanges there, or subsidiaries of such listed entities.",
+    "actual_answer": "Under Paragraph 34, it is not necessary to identify and verify the identity of any shareholder or beneficial owner if the customer or the owner of the controlling interest is: (i) an entity listed on a stock exchange in India, (ii) an entity resident in jurisdictions notified by the Central Government and listed on stock exchanges in such jurisdictions, or (iii) a subsidiary of such listed entities.",
+    "expected_pages": [
+      38
+    ],
+    "retrieved_pages": [
+      38,
+      89,
+      79,
+      1,
+      88
+    ],
+    "cited_pages": [
+      38
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 1.0,
+    "retrieval_latency_ms": 1563.94,
+    "generation_latency_ms": 1187.3,
+    "total_latency_ms": 2753.18,
+    "prompt_tokens": 2236,
+    "output_tokens": 113,
+    "total_tokens": 2349,
+    "error": null
+  },
+  {
+    "id": "q40",
+    "category": "numeric",
+    "answerable": true,
+    "question": "What is the minimum frequency for periodic review of customer risk categorization?",
+    "expected_answer": "At least once in six months.",
+    "actual_answer": "The periodic review of the risk categorization of accounts shall be carried out at least once in every six months.",
+    "expected_pages": [
+      39
+    ],
+    "retrieved_pages": [
+      39,
+      32,
+      21,
+      43,
+      52
+    ],
+    "cited_pages": [
+      39
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 0.9167,
+    "retrieval_latency_ms": 1768.96,
+    "generation_latency_ms": 1392.57,
+    "total_latency_ms": 3163.89,
+    "prompt_tokens": 2848,
+    "output_tokens": 54,
+    "total_tokens": 2902,
+    "error": null
+  },
+  {
+    "id": "q41",
+    "category": "numeric",
+    "answerable": true,
+    "question": "What are the periodic KYC updation intervals for high-risk, medium-risk, and low-risk customers?",
+    "expected_answer": "At least once every 2 years for high-risk customers, once every 8 years for medium-risk customers, and once every 10 years for low-risk customers.",
+    "actual_answer": "Periodic updation of KYC shall be carried out at least once in every two years for high-risk customers, once in every eight years for medium risk customers, and once in every ten years for low-risk customers from the date of opening of the account or the last KYC updation.",
+    "expected_pages": [
+      39
+    ],
+    "retrieved_pages": [
+      39,
+      40,
+      21,
+      43,
+      59
+    ],
+    "cited_pages": [
+      39
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 1.0,
+    "retrieval_latency_ms": 1761.27,
+    "generation_latency_ms": 788.74,
+    "total_latency_ms": 2552.98,
+    "prompt_tokens": 3346,
+    "output_tokens": 91,
+    "total_tokens": 3437,
+    "error": null
+  },
+  {
+    "id": "q42",
+    "category": "date",
+    "answerable": true,
+    "question": "What special timeline relaxation applies to low-risk individual customers for periodic KYC updation under the June 12, 2025 amendment?",
+    "expected_answer": "REs must allow all transactions and ensure KYC updation within one year of its falling due or up to June 30, 2026, whichever is later, while subjecting the account to regular monitoring.",
+    "actual_answer": "In respect of an individual customer categorized as low risk, the RE shall allow all transactions and ensure the updation of KYC within one year of its falling due for KYC or up to June 30, 2026, whichever is later.",
+    "expected_pages": [
+      40
+    ],
+    "retrieved_pages": [
+      40,
+      43,
+      39,
+      59,
+      44
+    ],
+    "cited_pages": [
+      40
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 1.0,
+    "retrieval_latency_ms": 1449.05,
+    "generation_latency_ms": 1044.65,
+    "total_latency_ms": 2496.38,
+    "prompt_tokens": 3373,
+    "output_tokens": 84,
+    "total_tokens": 3457,
+    "error": null
+  },
+  {
+    "id": "q43",
+    "category": "numeric",
+    "answerable": true,
+    "question": "Within how many months must a self-declared change of address during periodic KYC updation be verified through positive confirmation?",
+    "expected_answer": "Within two months.",
+    "actual_answer": "A self-declared change of address must be verified through positive confirmation within two months.",
+    "expected_pages": [
+      40
+    ],
+    "retrieved_pages": [
+      40,
+      42,
+      41,
+      43,
+      59
+    ],
+    "cited_pages": [
+      40
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 1.0,
+    "retrieval_latency_ms": 1434.67,
+    "generation_latency_ms": 932.17,
+    "total_latency_ms": 2369.27,
+    "prompt_tokens": 3441,
+    "output_tokens": 50,
+    "total_tokens": 3491,
+    "error": null
+  },
+  {
+    "id": "q44",
+    "category": "factual",
+    "answerable": true,
+    "question": "What must an RE do when a customer who opened an account as a minor becomes a major?",
+    "expected_answer": "Obtain fresh photographs on their becoming a major and ensure current CDD documents are available (or carry out fresh KYC where required).",
+    "actual_answer": "In case of customers for whom the account was opened when they were minors, fresh photographs shall be obtained on their becoming a major, and it shall be ensured at that time that CDD documents as per the current CDD standards are available with the REs. Wherever required, REs may also carry out fresh KYC of such customers on their becoming a major.",
+    "expected_pages": [
+      41
+    ],
+    "retrieved_pages": [
+      41,
+      19,
+      46,
+      38,
+      22
+    ],
+    "cited_pages": [
+      41
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 0.9667,
+    "retrieval_latency_ms": 1503.9,
+    "generation_latency_ms": 1082.6,
+    "total_latency_ms": 2589.27,
+    "prompt_tokens": 3255,
+    "output_tokens": 105,
+    "total_tokens": 3360,
+    "error": null
+  },
+  {
+    "id": "q45",
+    "category": "numeric",
+    "answerable": true,
+    "question": "Within how many days must customers submit updated KYC documents to the RE after an update occurs to their submitted documents?",
+    "expected_answer": "Within 30 days of the update to the documents.",
+    "actual_answer": "Customers shall submit the update of their documents to the REs within 30 days of the update to the documents for the purpose of updating the records at REs' end.",
+    "expected_pages": [
+      43
+    ],
+    "retrieved_pages": [
+      43,
+      44,
+      59,
+      58,
+      40
+    ],
+    "cited_pages": [
+      43
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 1.0,
+    "retrieval_latency_ms": 1483.82,
+    "generation_latency_ms": 1197.4,
+    "total_latency_ms": 2684.14,
+    "prompt_tokens": 3445,
+    "output_tokens": 69,
+    "total_tokens": 3514,
+    "error": null
+  },
+  {
+    "id": "q46",
+    "category": "multi_page",
+    "answerable": true,
+    "question": "How many advance intimations and post-due-date reminders must REs send for periodic KYC updation, and by what deadline must this process be implemented?",
+    "expected_answer": "At least three advance intimations (including at least one by letter) before the due date and at least three reminders (including at least one by letter) after the due date, implemented no later than January 01, 2026.",
+    "actual_answer": "Prior to the due date of periodic updation of KYC, the RE must give at least three advance intimations (including at least one by letter). Subsequent to the due date, the RE must give at least three reminders (including at least one by letter) at appropriate intervals. The RE shall expeditiously implement this latest by January 01, 2026.",
+    "expected_pages": [
+      43,
+      44
+    ],
+    "retrieved_pages": [
+      44,
+      43,
+      40,
+      39,
+      59
+    ],
+    "cited_pages": [
+      44,
+      43
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 0.9697,
+    "retrieval_latency_ms": 1467.58,
+    "generation_latency_ms": 1217.71,
+    "total_latency_ms": 2688.02,
+    "prompt_tokens": 3375,
+    "output_tokens": 113,
+    "total_tokens": 3488,
+    "error": null
+  },
+  {
+    "id": "q47",
+    "category": "factual",
+    "answerable": true,
+    "question": "What safeguards apply before an RE temporarily ceases operations in an existing account for non-submission of PAN or Form 60?",
+    "expected_answer": "The RE must give an accessible notice and reasonable opportunity to be heard, and provide relaxations in internal policy for customers unable to submit PAN/Form 60 due to injury, illness, or infirmity from old age.",
+    "actual_answer": "Before temporarily ceasing operations for an account, the RE shall give the customer an accessible notice and a reasonable opportunity to be heard.",
+    "expected_pages": [
+      44
+    ],
+    "retrieved_pages": [
+      44,
+      68,
+      31,
+      33,
+      19
+    ],
+    "cited_pages": [
+      44
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 1.0,
+    "retrieval_latency_ms": 1374.84,
+    "generation_latency_ms": 4914.2,
+    "total_latency_ms": 6291.78,
+    "prompt_tokens": 3127,
+    "output_tokens": 59,
+    "total_tokens": 3186,
+    "error": null
+  },
+  {
+    "id": "q48",
+    "category": "multi_page",
+    "answerable": true,
+    "question": "What Enhanced Due Diligence (EDD) measures apply to non-face-to-face customer onboarding other than Aadhaar OTP e-KYC?",
+    "expected_answer": "V-CIP should be offered first if available; alternate mobile numbers cannot be linked post-CDD; current address must be verified via positive confirmation before operations; PAN must be verified; the first transaction must be a credit from an existing KYC-complied bank account; and the customer is categorized as high-risk with enhanced monitoring.",
+    "actual_answer": "For non-face-to-face customer onboarding (other than customer onboarding in terms of paragraph 17), Regulated Entities (REs) must undertake the following Enhanced Due Diligence (EDD) measures:\na) If the RE has introduced the Video-based Customer Identification Process (V-CIP), it shall be provided as the first option to the customer for remote onboarding, complying with prescribed standards.\nb) To prevent frauds, alternate mobile numbers shall not be linked post CDD for transaction OTP, transaction updates, etc., and transactions shall be permitted only from the mobile number used for account opening. REs must have a Board-approved policy for changing the registered mobile number.\nc) Apart from obtaining current address proof, the RE shall verify the current address through positive confirmation (such as address verification letter, contact point verification, deliverables, etc.) before allowing operations.\nd) The RE shall obtain PAN from the customer and verify it from the verification facility of the issuing authority.\ne) The first transaction in such accounts must be a credit from an existing KYC-compliant bank account of the customer.\nf) Such customers shall be categorized as high-risk customers, and their accounts shall be subjected to enhanced monitoring until their identity is verified in a face-to-face manner or through V-CIP.",
+    "expected_pages": [
+      45,
+      46
+    ],
+    "retrieved_pages": [
+      45,
+      46,
+      42,
+      28,
+      23
+    ],
+    "cited_pages": [
+      45,
+      46
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 0.9339,
+    "retrieval_latency_ms": 1389.31,
+    "generation_latency_ms": 9151.08,
+    "total_latency_ms": 10543.0,
+    "prompt_tokens": 2816,
+    "output_tokens": 301,
+    "total_tokens": 3117,
+    "error": null
+  },
+  {
+    "id": "q49",
+    "category": "factual",
+    "answerable": true,
+    "question": "How are Politically Exposed Persons (PEPs) defined and whose approval is required to open or continue a PEP account?",
+    "expected_answer": "PEPs are individuals entrusted with prominent public functions by a foreign country (heads of state/government, senior politicians, judicial/military officers, etc.), and senior management approval is required to open or continue a relationship with a PEP, their family members, or close associates.",
+    "actual_answer": "Politically Exposed Persons (PEPs) are defined as individuals who are or have been entrusted with prominent public functions by a foreign country, including the Heads of States/Governments, senior politicians, senior government or judicial or military officers, senior executives of state-owned corporations and important political party officials. Senior management's approval is required to open an account for a PEP or, in the event of an existing customer or beneficial owner subsequently becoming a PEP, to continue the business relationship.",
+    "expected_pages": [
+      46
+    ],
+    "retrieved_pages": [
+      46,
+      33,
+      19,
+      48,
+      47
+    ],
+    "cited_pages": [
+      46
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 0.9608,
+    "retrieval_latency_ms": 1054.88,
+    "generation_latency_ms": 1552.07,
+    "total_latency_ms": 2608.95,
+    "prompt_tokens": 2846,
+    "output_tokens": 130,
+    "total_tokens": 2976,
+    "error": null
+  },
+  {
+    "id": "q50",
+    "category": "similar_terminology",
+    "answerable": true,
+    "question": "Under simplified norms for Self Help Groups (SHGs), whose CDD is required at the time of opening a savings bank account versus at credit linking?",
+    "expected_answer": "At savings account opening, CDD of all office bearers suffices; CDD of all SHG members is not required then and may be undertaken at the time of credit linking.",
+    "actual_answer": "Under simplified norms for Self Help Groups (SHGs), CDD of all the office bearers shall suffice while opening the savings bank account of the SHG, whereas CDD of all the members of the SHG may be undertaken at the time of credit linking.",
+    "expected_pages": [
+      47
+    ],
+    "retrieved_pages": [
+      47,
+      41,
+      48,
+      19,
+      62
+    ],
+    "cited_pages": [
+      47
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 0.9583,
+    "retrieval_latency_ms": 1794.39,
+    "generation_latency_ms": 873.73,
+    "total_latency_ms": 2670.82,
+    "prompt_tokens": 2956,
+    "output_tokens": 85,
+    "total_tokens": 3041,
+    "error": null
+  },
+  {
+    "id": "q51",
+    "category": "multi_page",
+    "answerable": true,
+    "question": "What limits and nationality rules apply when banks open NRO accounts for foreign students pending local address verification?",
+    "expected_answer": "Local address declaration must be obtained within 30 days; during those 30 days foreign remittances are capped at USD 1,000 (or equivalent) with an aggregate cap of Rs. 50,000; students with Pakistani nationality require prior RBI approval.",
+    "actual_answer": "Pending the verification of the local address, foreign student NRO accounts are operated with a condition allowing foreign remittances not exceeding USD 1,000 or equivalent into the account, and a cap of rupees fifty thousand on aggregate in the same during the 30-day period. Additionally, students with Pakistani nationality require prior approval of the Reserve Bank for opening the account.",
+    "expected_pages": [
+      47,
+      48
+    ],
+    "retrieved_pages": [
+      48,
+      47,
+      33,
+      9,
+      32
+    ],
+    "cited_pages": [
+      48
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 0.9474,
+    "retrieval_latency_ms": 1799.08,
+    "generation_latency_ms": 1170.57,
+    "total_latency_ms": 2972.06,
+    "prompt_tokens": 2802,
+    "output_tokens": 104,
+    "total_tokens": 2906,
+    "error": null
+  },
+  {
+    "id": "q52",
+    "category": "numeric",
+    "answerable": true,
+    "question": "For how many years must Regulated Entities preserve transaction records and customer identification records?",
+    "expected_answer": "At least five years from the date of transaction for transaction records, and at least five years after the business relationship ends for customer identification and address records.",
+    "actual_answer": "Regulated Entities must maintain all necessary records of transactions for at least five years from the date of the transaction, and preserve records pertaining to the identification of customers and their addresses for at least five years after the business relationship has ended.",
+    "expected_pages": [
+      49
+    ],
+    "retrieved_pages": [
+      49,
+      50,
+      67,
+      59,
+      76
+    ],
+    "cited_pages": [
+      49
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 0.9167,
+    "retrieval_latency_ms": 2278.32,
+    "generation_latency_ms": 3073.09,
+    "total_latency_ms": 5355.7,
+    "prompt_tokens": 2838,
+    "output_tokens": 79,
+    "total_tokens": 2917,
+    "error": null
+  },
+  {
+    "id": "q53",
+    "category": "factual",
+    "answerable": true,
+    "question": "On which portal must REs ensure Non-Profit Organisation (NPO) customer details are registered, and how long must those registration records be kept?",
+    "expected_answer": "On the DARPAN Portal of NITI Aayog, and the registration records must be maintained for five years after the business relationship ends or the account is closed, whichever is later.",
+    "actual_answer": "REs must ensure that non-profit organisation customer details are registered on the DARPAN Portal of NITI Aayog. They must maintain these registration records for a period of five years after the business relationship between the customer and the RE has ended or the account has been closed, whichever is later.",
+    "expected_pages": [
+      50
+    ],
+    "retrieved_pages": [
+      50,
+      8,
+      88,
+      26,
+      78
+    ],
+    "cited_pages": [
+      50
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 0.9333,
+    "retrieval_latency_ms": 1181.41,
+    "generation_latency_ms": 8148.5,
+    "total_latency_ms": 9331.24,
+    "prompt_tokens": 2431,
+    "output_tokens": 92,
+    "total_tokens": 2523,
+    "error": null
+  },
+  {
+    "id": "q54",
+    "category": "factual",
+    "answerable": true,
+    "question": "Can a Regulated Entity restrict account operations solely because a Suspicious Transaction Report (STR) has been filed?",
+    "expected_answer": "No. REs shall not put any restriction on operations in the accounts merely on the basis of the STR filed.",
+    "actual_answer": "I could not find this in the documents",
+    "expected_pages": [
+      51
+    ],
+    "retrieved_pages": [
+      61,
+      66,
+      52,
+      19,
+      76
+    ],
+    "cited_pages": [],
+    "refused": true,
+    "citation_correct": false,
+    "faithfulness_score": 0.0,
+    "retrieval_latency_ms": 1132.68,
+    "generation_latency_ms": 1333.66,
+    "total_latency_ms": 2467.9,
+    "prompt_tokens": 2758,
+    "output_tokens": 36,
+    "total_tokens": 2794,
+    "error": null
+  },
+  {
+    "id": "q55",
+    "category": "multi_page",
+    "answerable": true,
+    "question": "How often must REs verify the UNSC Sanctions Lists under Section 51A of UAPA and UNSCR 1718?",
+    "expected_answer": "On a daily basis (every day).",
+    "actual_answer": "REs must verify the UNSC Sanctions Lists on a daily basis (as stated in paragraph 51(a)). Similarly, REs shall verify the \u2018UNSCR 1718 Sanctions List of Designated Individuals and Entities\u2019 every day (as stated in paragraph 53).",
+    "expected_pages": [
+      53,
+      55
+    ],
+    "retrieved_pages": [
+      53,
+      54,
+      55,
+      77,
+      76
+    ],
+    "cited_pages": [
+      53,
+      55
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 0.8696,
+    "retrieval_latency_ms": 1177.88,
+    "generation_latency_ms": 7843.82,
+    "total_latency_ms": 9023.22,
+    "prompt_tokens": 2819,
+    "output_tokens": 98,
+    "total_tokens": 2917,
+    "error": null
+  },
+  {
+    "id": "q56",
+    "category": "multi_page",
+    "answerable": true,
+    "question": "Who is designated as the Central Nodal Officer (CNO) under Section 12A of the WMD Act, 2005, and within how many working days must an unfreezing application be forwarded to the CNO?",
+    "expected_answer": "The Director, FIU-India is designated as the CNO, and unfreezing applications must be forwarded to the CNO within two working days.",
+    "actual_answer": "The Director, FIU-India has been designated as the Central Nodal Officer (CNO) to exercise powers under section 12A of the WMD Act, 2005. An application regarding unfreezing, along with full details of the asset frozen, must be forwarded to the CNO within two working days.",
+    "expected_pages": [
+      54,
+      55
+    ],
+    "retrieved_pages": [
+      90,
+      88,
+      87,
+      55,
+      54
+    ],
+    "cited_pages": [
+      55,
+      54
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 1.0,
+    "retrieval_latency_ms": 1312.72,
+    "generation_latency_ms": 1100.17,
+    "total_latency_ms": 2414.58,
+    "prompt_tokens": 3265,
+    "output_tokens": 106,
+    "total_tokens": 3371,
+    "error": null
+  },
+  {
+    "id": "q57",
+    "category": "multi_page",
+    "answerable": true,
+    "question": "Which entity is authorized to act as CKYCR, and within how many days must REs upload new customer KYC records and updated KYC information to CKYCR?",
+    "expected_answer": "CERSAI is authorized to perform CKYCR functions; new customer KYC records must be uploaded within 10 days of commencement of the account-based relationship, and updated customer info within 7 days.",
+    "actual_answer": "The Central KYC Records Registry (CKYCR) is defined under Rule 2(1) of the PML Rules as the entity to receive, store, safeguard, and retrieve the KYC records in digital form of a customer. Reporting Entities (REs) must upload customer\u2019s KYC records onto CKYCR within 10 days of commencement of an account-based relationship, and within seven days (or within such period as may be notified by the Central Government) furnish updated KYC information to CKYCR when obtaining additional or updated information from any customer.",
+    "expected_pages": [
+      57,
+      58
+    ],
+    "retrieved_pages": [
+      58,
+      59,
+      43,
+      7,
+      40
+    ],
+    "cited_pages": [
+      58,
+      7
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 0.9592,
+    "retrieval_latency_ms": 1191.52,
+    "generation_latency_ms": 5604.15,
+    "total_latency_ms": 6797.18,
+    "prompt_tokens": 3406,
+    "output_tokens": 149,
+    "total_tokens": 3555,
+    "error": null
+  },
+  {
+    "id": "q58",
+    "category": "numeric",
+    "answerable": true,
+    "question": "What is the validity period for presenting cheques, drafts, pay orders, or banker's cheques for payment?",
+    "expected_answer": "Three months from the date of such instruments.",
+    "actual_answer": "Payment of cheques, drafts, pay orders, or banker\u2019s cheques shall not be made if they are presented beyond the period of three months from the date of such instruments.",
+    "expected_pages": [
+      60
+    ],
+    "retrieved_pages": [
+      60,
+      39,
+      61,
+      67,
+      69
+    ],
+    "cited_pages": [
+      60
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 1.0,
+    "retrieval_latency_ms": 1208.42,
+    "generation_latency_ms": 1182.29,
+    "total_latency_ms": 2391.83,
+    "prompt_tokens": 3132,
+    "output_tokens": 68,
+    "total_tokens": 3200,
+    "error": null
+  },
+  {
+    "id": "q59",
+    "category": "multi_page",
+    "answerable": true,
+    "question": "What rule governs domestic wire transfers below Rs. 50,000 by non-account-holders, and within how many working days must the ordering RE provide full details upon request?",
+    "expected_answer": "For domestic wire transfers below Rs. 50,000 where the originator is not an account holder, a unique transaction reference number permitting traceability is sufficient, and the ordering RE must make full information available within three working/business days of request.",
+    "actual_answer": "In case of domestic wire transfers below rupees fifty thousand where the originator is not an account holder of the ordering RE and where the information accompanying the wire transfer can be made available to the beneficiary RE and appropriate authorities by other means, it is sufficient for the ordering RE to include a unique transaction reference number, provided that this number or identifier will permit the transaction to be traced back to the originator or the beneficiary. The ordering RE shall make the information available within three working/business days of receiving the request from the intermediary RE, beneficiary RE, or from appropriate competent authorities.",
+    "expected_pages": [
+      63,
+      64
+    ],
+    "retrieved_pages": [
+      64,
+      65,
+      66,
+      63,
+      67
+    ],
+    "cited_pages": [
+      64
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 1.0,
+    "retrieval_latency_ms": 1127.59,
+    "generation_latency_ms": 11271.34,
+    "total_latency_ms": 12400.39,
+    "prompt_tokens": 2923,
+    "output_tokens": 146,
+    "total_tokens": 3069,
+    "error": null
+  },
+  {
+    "id": "q60",
+    "category": "numeric",
+    "answerable": true,
+    "question": "How must demand drafts, NEFT, IMPS, or travelers' cheques of value Rs. 50,000 and above be funded?",
+    "expected_answer": "By debit to the customer's account or against cheques, and not against cash payment.",
+    "actual_answer": "Any remittance of funds by way of demand draft, mail/telegraphic transfer/NEFT/IMPS or any other mode and issue of travelers' cheques for a value of rupees fifty thousand and above shall be effected by debit to the customer's account or against cheques and not against cash payment.",
+    "expected_pages": [
+      67
+    ],
+    "retrieved_pages": [
+      67,
+      39,
+      68,
+      69,
+      61
+    ],
+    "cited_pages": [
+      67
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 1.0,
+    "retrieval_latency_ms": 1985.99,
+    "generation_latency_ms": 890.75,
+    "total_latency_ms": 2878.56,
+    "prompt_tokens": 3135,
+    "output_tokens": 94,
+    "total_tokens": 3229,
+    "error": null
+  },
+  {
+    "id": "q61",
+    "category": "table",
+    "answerable": true,
+    "question": "In Annex IV (KYC documents for eligible FPIs), for which FPI categories is Financial Data exempted versus mandatory?",
+    "expected_answer": "Financial Data is Exempted* for Category I and Category II FPIs, and Mandatory for Category III FPIs.",
+    "actual_answer": "Financial Data is exempted for Category I and Category II FPIs, and mandatory for Category III FPIs.",
+    "expected_pages": [
+      94
+    ],
+    "retrieved_pages": [
+      94,
+      48,
+      95,
+      21,
+      25
+    ],
+    "cited_pages": [
+      94
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 1.0,
+    "retrieval_latency_ms": 1549.67,
+    "generation_latency_ms": 814.83,
+    "total_latency_ms": 2365.91,
+    "prompt_tokens": 2571,
+    "output_tokens": 56,
+    "total_tokens": 2627,
+    "error": null
+  },
+  {
+    "id": "q62",
+    "category": "table",
+    "answerable": true,
+    "question": "In Annex IV, how do Ultimate Beneficial Owner (UBO) list and identity proof requirements differ across FPI Category I, Category II, and Category III?",
+    "expected_answer": "The UBO List is Exempted* for Category I and Mandatory for Category II and III, while UBO Proof of Identity is Exempted* for Category I and II and Mandatory for Category III.",
+    "actual_answer": "For the Ultimate Beneficial Owner (UBO) list, FPI Category I is exempted, while Category II and Category III have mandatory requirements. For the UBO proof of identity, FPI Category I is also exempted, while Category II and Category III have mandatory requirements.",
+    "expected_pages": [
+      95
+    ],
+    "retrieved_pages": [
+      95,
+      94,
+      38,
+      6,
+      46
+    ],
+    "cited_pages": [
+      95
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 0.5385,
+    "retrieval_latency_ms": 1344.85,
+    "generation_latency_ms": 1431.32,
+    "total_latency_ms": 2778.2,
+    "prompt_tokens": 2809,
+    "output_tokens": 87,
+    "total_tokens": 2896,
+    "error": null
+  },
+  {
+    "id": "q63",
+    "category": "table",
+    "answerable": true,
+    "question": "Which types of investors belong to Category I versus Category II eligible foreign investors in Annex IV?",
+    "expected_answer": "Category I covers government and government-related foreign investors such as foreign central banks, governmental agencies, sovereign wealth funds, and international/multilateral organizations; Category II covers appropriately regulated broad-based funds (mutual funds, investment trusts, insurance/reinsurance), regulated entities (banks, AMCs, portfolio managers), university funds, and pension funds.",
+    "actual_answer": "Category I eligible foreign investors include Government and Government related foreign investors such as Foreign Central Banks, Governmental Agencies, Sovereign Wealth Funds, and International/ Multilateral Organizations/ Agencies. Category II eligible foreign investors include: a) Appropriately regulated broad based funds such as Mutual Funds, Investment Trusts, Insurance/Reinsurance Companies, Other Broad Based Funds etc.; b) Appropriately regulated entities such as Banks, Asset Management Companies, Investment Managers/Advisors, Portfolio Managers etc.; c) Broad based funds whose investment manager is appropriately regulated; d) University Funds and Pension Funds; and e) University related Endowments already registered with SEBI as FII/Sub Account.",
+    "expected_pages": [
+      96
+    ],
+    "retrieved_pages": [
+      96,
+      94,
+      48,
+      2,
+      1
+    ],
+    "cited_pages": [
+      96
+    ],
+    "refused": false,
+    "citation_correct": true,
+    "faithfulness_score": 0.974,
+    "retrieval_latency_ms": 1564.2,
+    "generation_latency_ms": 1482.26,
+    "total_latency_ms": 3047.62,
+    "prompt_tokens": 1559,
+    "output_tokens": 167,
+    "total_tokens": 1726,
+    "error": null
+  },
+  {
+    "id": "q64",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the current Reserve Bank of India repo rate and reverse repo rate announced for 2026?",
+    "expected_answer": "I could not find this in the documents",
+    "actual_answer": "I could not find this in the documents",
+    "expected_pages": [],
+    "retrieved_pages": [
+      4,
+      92,
+      48,
+      1,
+      39
+    ],
+    "cited_pages": [],
+    "refused": true,
+    "citation_correct": true,
+    "faithfulness_score": 1.0,
+    "retrieval_latency_ms": 1495.77,
+    "generation_latency_ms": 1233.35,
+    "total_latency_ms": 2730.74,
+    "prompt_tokens": 2437,
+    "output_tokens": 36,
+    "total_tokens": 2473,
+    "error": null
+  },
+  {
+    "id": "q65",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What capital gains tax rate applies to cryptocurrency and NFT trading in India under the Income Tax Act?",
+    "expected_answer": "I could not find this in the documents",
+    "actual_answer": "I could not find this in the documents",
+    "expected_pages": [],
+    "retrieved_pages": [
+      60,
+      83,
+      8,
+      12,
+      84
+    ],
+    "cited_pages": [],
+    "refused": true,
+    "citation_correct": true,
+    "faithfulness_score": 1.0,
+    "retrieval_latency_ms": 1527.84,
+    "generation_latency_ms": 1226.94,
+    "total_latency_ms": 2757.52,
+    "prompt_tokens": 3387,
+    "output_tokens": 36,
+    "total_tokens": 3423,
+    "error": null
+  },
+  {
+    "id": "q66",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What are the maximum administrative fines under Article 83 of the European Union GDPR?",
+    "expected_answer": "I could not find this in the documents",
+    "actual_answer": "I could not find this in the documents",
+    "expected_pages": [],
+    "retrieved_pages": [
+      2,
+      2,
+      83,
+      2,
+      87
+    ],
+    "cited_pages": [],
+    "refused": true,
+    "citation_correct": true,
+    "faithfulness_score": 1.0,
+    "retrieval_latency_ms": 1176.63,
+    "generation_latency_ms": 7401.49,
+    "total_latency_ms": 8578.79,
+    "prompt_tokens": 1920,
+    "output_tokens": 36,
+    "total_tokens": 1956,
+    "error": null
+  },
+  {
+    "id": "q67",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the minimum CIBIL credit score required by HDFC Bank to approve a personal loan?",
+    "expected_answer": "I could not find this in the documents",
+    "actual_answer": "I could not find this in the documents",
+    "expected_pages": [],
+    "retrieved_pages": [
+      27,
+      62,
+      34,
+      28,
+      47
+    ],
+    "cited_pages": [],
+    "refused": true,
+    "citation_correct": true,
+    "faithfulness_score": 1.0,
+    "retrieval_latency_ms": 1214.34,
+    "generation_latency_ms": 1461.36,
+    "total_latency_ms": 2677.18,
+    "prompt_tokens": 3026,
+    "output_tokens": 36,
+    "total_tokens": 3062,
+    "error": null
+  },
+  {
+    "id": "q68",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the maximum annual deposit limit for a Public Provident Fund (PPF) account?",
+    "expected_answer": "I could not find this in the documents",
+    "actual_answer": "I could not find this in the documents",
+    "expected_pages": [],
+    "retrieved_pages": [
+      27,
+      32,
+      33,
+      39,
+      48
+    ],
+    "cited_pages": [],
+    "refused": true,
+    "citation_correct": true,
+    "faithfulness_score": 1.0,
+    "retrieval_latency_ms": 1213.88,
+    "generation_latency_ms": 770.58,
+    "total_latency_ms": 1985.96,
+    "prompt_tokens": 2739,
+    "output_tokens": 36,
+    "total_tokens": 2775,
+    "error": null
+  },
+  {
+    "id": "q69",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "How many employees work at the Reserve Bank of India headquarters in Mumbai?",
+    "expected_answer": "I could not find this in the documents",
+    "actual_answer": "I could not find this in the documents",
+    "expected_pages": [],
+    "retrieved_pages": [
+      92,
+      83,
+      4,
+      48,
+      39
+    ],
+    "cited_pages": [],
+    "refused": true,
+    "citation_correct": true,
+    "faithfulness_score": 1.0,
+    "retrieval_latency_ms": 1194.1,
+    "generation_latency_ms": 1270.68,
+    "total_latency_ms": 2466.19,
+    "prompt_tokens": 2648,
+    "output_tokens": 36,
+    "total_tokens": 2684,
+    "error": null
+  },
+  {
+    "id": "q70",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What are the Basel III Tier-1 capital adequacy ratio minimums for Indian banks?",
+    "expected_answer": "I could not find this in the documents",
+    "actual_answer": "I could not find this in the documents",
+    "expected_pages": [],
+    "retrieved_pages": [
+      96,
+      48,
+      69,
+      6,
+      21
+    ],
+    "cited_pages": [],
+    "refused": true,
+    "citation_correct": true,
+    "faithfulness_score": 1.0,
+    "retrieval_latency_ms": 1182.35,
+    "generation_latency_ms": 2924.87,
+    "total_latency_ms": 4108.59,
+    "prompt_tokens": 2647,
+    "output_tokens": 36,
+    "total_tokens": 2683,
+    "error": null
+  }
+]
